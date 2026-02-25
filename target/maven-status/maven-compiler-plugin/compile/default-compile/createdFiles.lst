@@ -1,0 +1,4 @@
+com\avinash\pages\BasePage.class
+com\avinash\base\BaseTest.class
+com\avinash\pages\SecurePage.class
+com\avinash\pages\LoginPage.class

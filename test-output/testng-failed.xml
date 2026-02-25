@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [FlipkartSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="SportsTest(failed)">
+    <classes>
+      <class name="com.avinash.tests.SportsTest">
+        <methods>
+          <include name="end"/>
+          <include name="start"/>
+          <include name="verifySportsNavigation"/>
+        </methods>
+      </class> <!-- com.avinash.tests.SportsTest -->
+    </classes>
+  </test> <!-- SportsTest(failed) -->
+</suite> <!-- Failed suite [FlipkartSuite] -->
